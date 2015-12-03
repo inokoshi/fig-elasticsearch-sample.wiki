@@ -65,11 +65,11 @@ curl -XPUT 'http://<DOCKER_HOST>:9200/_template/sample_service-default' -d '
     }
 }'
 
-
-# bulk data and create index
+# input data and create index
 $ make bulk
 
 # visualize on kibana
+## you can see replaced user_contry.
 
 # put template
 
