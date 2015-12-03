@@ -15,7 +15,7 @@ RUN \
 $ docker-compose up -d
 
 # create template
-curl -XPUT 'http://<DOCKER_HOST>:9200/_template/sample_service-default' -d '
+$ curl -XPUT 'http://<DOCKER_HOST>:9200/_template/sample_service-default' -d '
 {
     "template": "sample_service-*",
     "settings" : {
